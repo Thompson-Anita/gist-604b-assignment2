@@ -1,44 +1,47 @@
 # gist-604b-assignment2
-GIST 604B Assignment 2:  QGIS Desktop GIS Projects  
 
-Overview
+# QGIS Desktop GIS
 
-i. This repository demonstrates the ten tutorials that were completed for the second week of GIST 604B Open Source GIS.  The modules documented in this repository cover map making, working with vectors and rasters, table and spatial joins and additional skills.  The tutorials combined with practice in GitHub will help create a consistent practice in using the skills.
+**Student:** Anita Thompson
 
-ii.  The skills practiced were cartography, understanding QGIS projections, reading and joining attributes, working with the QGIS toolboxes, and importing various file types
+**Course:** GIST 604B – Open Source 
 
-Software Environment
+**Module:** M2 QGIS Desktop GIS
 
-i. QGIS Desktop Version 4.2.3
+**University of Arizona**
 
-ii. Operating System is Windows 11
+## Project Description
+This repository demonstrated the ten tutorials that were completed for the second week of GIST 604B Open Source GIS.  The modules documented in this repository cover map making, working with vector and raster, table and spatial joins and additional skills.  The tutorials combined with practice in GitHub will help create a consistent practice in using the skills. The skills practiced were cartography, understanding QGIS projections, reading and joining attributes, working with the QGIS toolboxes, and importing various file types
 
-iii. QGIS Plug ins used were DB Community, GRASS Processing Provider, MetaSearch Catalog Client, Tool Processing
+## Tools and Technologies
+- QGIS Desktop Version 4.2.3
+- QGIS Plug ins: DB Community, GRASS Processing Provider, MetaSearch Catalog Client, Tool Processing
 
-Completed Tutorials
+## What I Did
+- Completed ten tutorials for QGIS including:
+   
+i. Making a Map 
 
-i. Making a Map https://www.qgistutorials.com/en/docs/3/making_a_map.html
+ii. Working with Projections 
 
-ii. Working with Projections https://www.qgistutorials.com/en/docs/3/working_with_projections.html
+iii. Working with Attributes 
 
-iii. Working with Attributes https://www.qgistutorials.com/en/docs/3/working_with_attributes.html
+iv. Importing Spreadsheets or CSV files 
 
-iv. Importing Spreadsheets or CSV files https://www.qgistutorials.com/en/docs/3/importing_spreadsheets_csv.html
+v. Basic Vector Styling 
 
-v. Basic Vector Styling https://www.qgistutorials.com/en/docs/3/basic_vector_styling.html
+vi. Basic Raster Styling and Analysis 
 
-vi. Basic Raster Styling and Analysis https://www.qgistutorials.com/en/docs/3/raster_styling_and_analysis.html
+vii. Performing Table Joins 
 
-vii. Performing Table Joins https://www.qgistutorials.com/en/docs/3/performing_table_joins.html
+viii. Performing Spatial Joins 
 
-viii. Performing Spatial Joins https://www.qgistutorials.com/en/docs/3/performing_spatial_joins.html
+ix. Performing Spatial Queries
 
-ix. Performing Spatial Queries https://www.qgistutorials.com/en/docs/3/performing_spatial_queries.html
+x. Working with Terrain Data 
 
-x. Working with Terrain Data https://www.qgistutorials.com/en/docs/3/working_with_terrain.html
-
-Skills Demonstrated
-
+- Demonstrated new skills including:
+  
 i. QGIS overview and structure
 
 ii. Understanding how coordinate reference systems (CRS) work in QGIS
@@ -53,6 +56,42 @@ vi. Creating hillshade and countours with terrain data
 
 vii. Using various vector, GDAL and raster tools and algorithyms in the Toolbox
 
-Reflection
+## How to View / Run
+- Link to live GitHub Pages site at 
 
-Having never used QGIS previously and only using ESRI products, the new format was a bit of a challenge.  The concepts are the same for the most part, but QGIS has some added tools that had not been part of my previous skill set.  It took a bit to get used to where everything was and how to run the most common tools.  Once everything was a bit more clear, the overall workings of QGIS made more sense. The most challenging parts were how QGIS uses the CRS, making sure files were saved correctly in the project files, and working with the styling tools.  Since this is a learning exercise still, the future use of the skills is two fold.  First is to continue to hone my overall skills in any GIS that I use, and the second is to continue to learn how to efficiently use QGIS.
+## Repository Structure
+
+README.md
+
+projects
+
+- making_a_map_Thompson.qgz
+- working_with_projections_Thompson.qgz
+- working_with_attributes_Thompson.qgz
+- importing_spreadsheets_csv_Thompson.qgz
+- basic_vector_styling_Thompson.qgz
+- basic_raster_styling_analysis_Thompson.qgz
+- performing_table_joins_Thompson.qgz
+- performing_spatial_joins_Thompson.qgz
+- performing_spatial_queries_Thompson.qgz
+- working_with_terrain_data_Thompson.qgz
+
+outputs
+
+- making_a_map_Thompson.png
+- working_with_projections_Thompson.png
+- working_with_attributes_Thompson.png
+- importing_spreadsheets_csv_Thompson.png
+- basic_vector_styling_Thompson.png
+- basic_raster_styling_analysis_Thompson.png
+- performing_table_joins_Thompson.png
+- performing_spatial_joins_Thompson.png
+- performing_spatial_queries_Thompson.png
+- working_with_terrain_data_Thompson.png
+
+ 
+
+
+
+
+
