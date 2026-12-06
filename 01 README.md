@@ -57,7 +57,7 @@ vi. Creating hillshade and countours with terrain data
 vii. Using various vector, GDAL and raster tools and algorithyms in the Toolbox
 
 ## How to View / Run
-- Link to live GitHub Pages site at 
+- Link to live GitHub Pages site at https://github.com/Thompson-Anita/gist-604b-assignment2
 
 ## Repository Structure
 
